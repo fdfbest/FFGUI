@@ -1,0 +1,27 @@
+# FFmpeg 二进制体积较大，请按 README 自行下载放到 ffmpeg/bin/
+ffmpeg/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# 本地运行时产物
+test_out/
+*.log
+
+# 本地临时测试脚本
+pad_test.py
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
